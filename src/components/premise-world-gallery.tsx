@@ -18,7 +18,7 @@ export function PremiseWorldGallery(){
         <div className="mt-9 border-y border-white/20 py-7"><p className="mb-3 font-mono text-xs tracking-widest text-[#cfdf8b]">THE SENTENCE</p><p className="text-xl leading-relaxed tracking-tight sm:text-2xl">{world.premise}</p><p className="mt-4 text-sm text-[#98a393]">Medium / {world.medium}</p></div>
         <div className="mt-7 grid gap-7 text-sm leading-7 sm:grid-cols-2"><div><h4 className="mb-3 font-mono text-xs tracking-widest text-[#cfdf8b]">SUBJECTS</h4><ul className="list-inside list-disc text-[#b3bcb0]">{world.subjects.map(name=><li key={name}>{name}</li>)}</ul></div><div><h4 className="mb-3 font-mono text-xs tracking-widest text-[#cfdf8b]">AUTHORED ACTIONS</h4><p className="text-[#b3bcb0]">{world.actions.join(' · ')}</p></div></div>
         <details className="mt-7 border-t border-white/20 pt-5"><summary className="w-fit cursor-pointer py-2 text-sm text-[#cfdf8b] focus-visible:outline-2">Inspect the world’s laws</summary><ul className="mt-4 space-y-4 text-base leading-7 text-[#b3bcb0]">{world.laws.map(law=><li key={law}>{law}</li>)}</ul></details>
-        <p className="mt-7 text-sm leading-7 text-[#98a393]">Generated first frames and opening previews from selected world packages. These images show authored intent; this gallery does not run a live world simulation.</p>
+        <p className="mt-7 text-sm leading-7 text-[#98a393]">Generated stills illustrate beats in each authored opening. This gallery does not run a live world simulation.</p>
       </div>
     </div>
   </section>;

@@ -1,7 +1,7 @@
 {
-  "htmlSha256": "af01f9354fe99760641b3185bb67906b8ea36e8355fec1347117b123022b9a9d",
+  "htmlSha256": "f71c7ddb7ddaca72a63041084d453567174ba41f0f70b74fd8f9c97286840cc8",
   "scripts": "site-cef46224a01e0d37.js",
-  "styles": "site-198b88cd3981c0cd.css",
+  "styles": "site-f7532515d00ddbeb.css",
   "routes": [
     "/",
     "/work/gprs-sitemap",

@@ -162,16 +162,22 @@
       "sha256": "68c4493c7c6c9aaff48defeeb6408e7ce705efc4c33363de4d9d6f5e07775064",
       "bytes": 111588,
       "mime": "font/ttf"
+    },
+    {
+      "path": "/portfolio/media/adf58d35f3d60dd6f1f0.webp",
+      "sha256": "adf58d35f3d60dd6f1f057271a12726fd26ead82c4728e7216da9c639318e1fb",
+      "bytes": 260520,
+      "mime": "image/webp"
     }
   ],
   "dungeonAssets": [
     {
       "path": "/experiments/dry-run-dungeon/runtime/index.html",
-      "sha256": "05974b637c4164f29d3f899f7c957a1c7cb750b64b0f32e3e64f5efa0026d11d",
-      "sourceSha256": "2877b198206cd0163713852ad5e0715323e0b7b914e8390f1332a4d755b106b7",
+      "sha256": "c75b3cf3bbcf1095845fb38df9658c399ec19a08eb884512c10863cd735b8a5c",
+      "sourceSha256": "c182a86235f8122ae45a901e4c273758fe6ca664523cefdaf93bb33ddf7e37c9",
       "transformation": "URL namespace only for text assets; binary files unchanged; HTML-only shared body/heading/UI font links; original script tags preserved",
-      "preTypographySha256": "2e21826703b97090f07d9eac264432651a4f0f2834a25ace8ca936e20f3da6c3",
-      "bytes": 95127
+      "preTypographySha256": "3eb493b2254f79f96ce408ee87c371109864319c7b796d016c2d39f08d285fab",
+      "bytes": 96405
     },
     {
       "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/07nlus5zn5uiu.js",
@@ -186,15 +192,21 @@
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/17exqsjantv48.css",
-      "sha256": "66d7f7d5b035fd6f9badaea2e66177ad7577020fab765f516f4e91f5203b7fc8",
-      "sourceSha256": "66d7f7d5b035fd6f9badaea2e66177ad7577020fab765f516f4e91f5203b7fc8",
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/0k79u6vr6w12s.js",
+      "sha256": "c4de7cb079ec5fd58da98c2a00c9bda8adfeb1ca03059c57d8d4706258db2c54",
+      "sourceSha256": "c4de7cb079ec5fd58da98c2a00c9bda8adfeb1ca03059c57d8d4706258db2c54",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/1e0895o92hpg0.js",
-      "sha256": "b1e0e68ed1c5c9f5c33363e09a58857b2f05e53eca7f6a025ad00a2f57d5ec8b",
-      "sourceSha256": "b1e0e68ed1c5c9f5c33363e09a58857b2f05e53eca7f6a025ad00a2f57d5ec8b",
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/29upob1gl8516.js",
+      "sha256": "1edbe65807126dcee1197deed5d3b078229ac1092582b584f8f926d44b0ab186",
+      "sourceSha256": "aa95d5f6ede5148be1362b893f5bb1cf42413f880db3d47ceb1490e5b38c7a5b",
+      "transformation": "URL namespace only for text assets; binary files unchanged"
+    },
+    {
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/2ic-3og7d-w-r.css",
+      "sha256": "bd7f927f7c70a4a4f2410792babfd84857bbf936ca2fb4545a7a507d64d9f64e",
+      "sourceSha256": "bd7f927f7c70a4a4f2410792babfd84857bbf936ca2fb4545a7a507d64d9f64e",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
@@ -204,20 +216,14 @@
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/3_374fqzvgg1d.js",
-      "sha256": "6918664d38909f6442650872dec76948e2b68823788987f97a8dfe92615d972b",
-      "sourceSha256": "07b558724d38b9299dcb71fcc85320369ea6e202d5fdd3dd2bbc4f9ad387a5a8",
-      "transformation": "URL namespace only for text assets; binary files unchanged"
-    },
-    {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/30bxakwyitjs2.js",
-      "sha256": "39bd8a6190e391752010e6ebc7e1b8c036e33c69e0aeead557f634099feb437c",
-      "sourceSha256": "ed555ec9be2c1d520853b776499927262e4f19d270350f7a2b9030bb6cd251fb",
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/3e0v_lhak9h3i.js",
+      "sha256": "0fbadb5cfdbb7a5590ab578659bcfbe7de9e0b5484d57bfcbf8408f3c8b63382",
+      "sourceSha256": "1abf5490e6a8af97c7ed96f406daf01f4bfc022afaeff30123ab6b6b56a52d73",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
       "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/3e42zbttbf27h.js",
-      "sha256": "88931a55e9ebb7d0a0c169357975eb5d59d80c4086d5107afc7c0f666b954a36",
+      "sha256": "f5128624683f6cc9c2e774df22c3edcacfebc6301e2dc815c7639c8866ed972b",
       "sourceSha256": "7dc6cbf3b0a32e1edf5232aaf8296d2a18d3008967fe164673fe77d2d1612cbf",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
@@ -234,9 +240,9 @@
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/turbopack-2mquyymtyelgb.js",
-      "sha256": "612ca71d01844d036d23fb0642cf0d4e36bd86c1100848e5dc816898bf9d1587",
-      "sourceSha256": "612ca71d01844d036d23fb0642cf0d4e36bd86c1100848e5dc816898bf9d1587",
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/turbopack-1ndcdjh74vzkh.js",
+      "sha256": "72b878b8f0a76798defb1435429c95b3cabfb27499ef561a6d896547cd4cdb41",
+      "sourceSha256": "72b878b8f0a76798defb1435429c95b3cabfb27499ef561a6d896547cd4cdb41",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
@@ -249,24 +255,6 @@
       "path": "/experiments/dry-run-dungeon/runtime/_next/static/chunks/turbopack-worker-1hrsqshz0gfey.js",
       "sha256": "cf3e52b25b4c37e2b5e8ddfe13b5cfda970faec44792881b195d518b691aa93d",
       "sourceSha256": "cf3e52b25b4c37e2b5e8ddfe13b5cfda970faec44792881b195d518b691aa93d",
-      "transformation": "URL namespace only for text assets; binary files unchanged"
-    },
-    {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/kLHNqCYqbhIy-lifal_6b/_buildManifest.js",
-      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
-      "sourceSha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
-      "transformation": "URL namespace only for text assets; binary files unchanged"
-    },
-    {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/kLHNqCYqbhIy-lifal_6b/_clientMiddlewareManifest.js",
-      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
-      "sourceSha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
-      "transformation": "URL namespace only for text assets; binary files unchanged"
-    },
-    {
-      "path": "/experiments/dry-run-dungeon/runtime/_next/static/kLHNqCYqbhIy-lifal_6b/_ssgManifest.js",
-      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
-      "sourceSha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
@@ -372,6 +360,24 @@
       "transformation": "URL namespace only for text assets; binary files unchanged"
     },
     {
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/ntnHv_7X3N4H8UcDWOzYb/_buildManifest.js",
+      "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
+      "sourceSha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
+      "transformation": "URL namespace only for text assets; binary files unchanged"
+    },
+    {
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/ntnHv_7X3N4H8UcDWOzYb/_clientMiddlewareManifest.js",
+      "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
+      "sourceSha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
+      "transformation": "URL namespace only for text assets; binary files unchanged"
+    },
+    {
+      "path": "/experiments/dry-run-dungeon/runtime/_next/static/ntnHv_7X3N4H8UcDWOzYb/_ssgManifest.js",
+      "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
+      "sourceSha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00",
+      "transformation": "URL namespace only for text assets; binary files unchanged"
+    },
+    {
       "path": "/experiments/dry-run-dungeon/runtime/tfjs/tfjs-backend-wasm-simd.wasm",
       "sha256": "77ebb28a6d34f371dbbf2086b7f2de8994acd8ea5a3cf1fa24d2c26c840cac7b",
       "sourceSha256": "77ebb28a6d34f371dbbf2086b7f2de8994acd8ea5a3cf1fa24d2c26c840cac7b",
@@ -396,7 +402,7 @@
       "transformation": "URL namespace only for text assets; binary files unchanged"
     }
   ],
-  "sourceAppCommit": "e8ab7ad7ae59a657c4c75f69ebdef479160ad6e4",
+  "sourceAppCommit": "f8a6536714a91b4ba9d209de966504415701de78",
   "typography": "Owner approved Geist for launch; all trial study fonts excluded.",
   "openExperimentClassification": [
     "Dry Run Dungeon",

@@ -22,7 +22,7 @@
 #culture-case-studies .rh-site .rh-hero-copy{width:640px;max-width:calc(100% - 162px);}
 #culture-case-studies .rh-site .rh-hero-copy h1{margin:0;font:700 64px/64px var(--rh-face),Arial,sans-serif;letter-spacing:0;}
 #culture-case-studies .rh-site .rh-hero-copy h1>span{display:block;}
-#culture-case-studies .rh-site .rh-hero-copy h1 em{font:inherit;color:var(--rh-ink);}
+#culture-case-studies .rh-site .rh-hero-copy h1 em{font:inherit;color:inherit;}
 #culture-case-studies .rh-hero-deck{max-width:500px;margin-top:29px;color:var(--rh-paper);font:500 14px/24.8px var(--rh-body-face);}
 #culture-case-studies .rh-site .rh-hero-deck p{font-family:inherit;}
 #culture-case-studies .rh-hero-deck p+p{margin-top:16px;}

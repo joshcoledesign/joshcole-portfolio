@@ -12,7 +12,7 @@ export default function HypePage(){
       <header className="border-b border-white/20 py-12 md:py-20">
         <p className="mb-5 font-mono text-xs tracking-[.14em] text-[#ff639f]">OPEN EXPERIMENT / ILLUSTRATION × CODE</p>
         <div className="grid items-end gap-8 lg:grid-cols-[1.1fr_1fr]">
-          <h1 className="text-[clamp(90px,17vw,240px)] leading-[.82] tracking-[-.075em]">Hype<span className="text-[#ff639f]">.</span></h1>
+          <h1 className="text-[clamp(90px,17vw,240px)] leading-[.82] tracking-[-.075em]">Hype<span>.</span></h1>
           <div className="max-w-xl"><h2 data-story-intro className="text-3xl leading-tight tracking-tight sm:text-5xl">The hand sets<br />the vocabulary.</h2><p className="mt-6 max-w-md text-base leading-7 text-[#b3b9b5]">These studies use my original illustrations. Change the seed, palette, scale, and motion controls to see how the same drawings produce different compositions.</p></div>
         </div>
       </header>
